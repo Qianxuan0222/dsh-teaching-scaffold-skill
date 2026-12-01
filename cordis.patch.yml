@@ -1,0 +1,4 @@
+- insert:
+    - id: teaching-scaffold-skill
+      name: '@qianxuan/dsh-teaching-scaffold-skill'
+      config: {}
