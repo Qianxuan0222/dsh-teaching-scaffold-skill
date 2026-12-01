@@ -1,6 +1,6 @@
 {
   "name": "dsh-teaching-scaffold-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A DSH skill that makes the agent a real teacher: define symbols first, teach prerequisites first, derive every step without skipping, and predict students' doubts before they ask. · 教学脚手架技能：先定义符号、先教前置、推导不跳步、预判学生卡点。",
   "type": "module",
   "main": "index.js",
@@ -46,5 +46,10 @@
     "locale/*.json",
     "icon.svg",
     "assets"
-  ]
+  ],
+  "author": "千萱 (Qianxuan0222)",
+  "homepage": "https://github.com/Qianxuan0222/dsh-teaching-scaffold-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Qianxuan0222/dsh-teaching-scaffold-skill/issues"
+  }
 }
