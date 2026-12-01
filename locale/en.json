@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Teaching scaffold",
-    "description": "A skill that makes the agent a real teacher: define symbols first, teach prerequisites first, derive every step without skipping, and predict students' doubts before they ask."
+    "description": "Makes the agent teach the way a good teacher does: names the symbols and prerequisites first, shows every step, and heads off the places students usually get stuck."
   }
 }

@@ -2,7 +2,7 @@
 
 [![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-skill-4f46e5.svg)](#)
-[![version](https://img.shields.io/badge/version-v1.0.0-green.svg)](#)
+[![version](https://img.shields.io/badge/version-v1.0.2-green.svg)](#)
 [![English](https://img.shields.io/badge/README-English-blue.svg)](README.EN.md)
 
 > 让 AI 真正"会当老师"：**先定义符号 → 先教前置 → 逐步推导不跳步 → 预判学生卡点提前讲掉**。
