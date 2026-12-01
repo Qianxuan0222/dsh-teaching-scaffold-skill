@@ -1,6 +1,6 @@
 {
   "name": "dsh-teaching-scaffold-skill",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "写讲义、出例题、做课件的时候，让 AI 像个懂行的老师：符号和前提先讲清楚，推导一步不落，顺手把学生最容易卡住的地方提前点掉。",
   "type": "module",
   "main": "index.js",
